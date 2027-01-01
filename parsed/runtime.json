@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "collected_at": 1798729897,
+  "collected_at": 1798796803,
   "complete": true,
   "globals": {
     "_G": {
@@ -1329,7 +1329,7 @@
                 },
                 "transformiceVersion": {
                   "type": "number",
-                  "value": 10.6
+                  "value": 10.61
                 }
               }
             },
